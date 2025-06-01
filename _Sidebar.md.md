@@ -20,7 +20,7 @@
     * [docker ps](Basiscommando's-Docker#2-docker-ps)
     * [docker stop / docker start](Basiscommando's-Docker#3-docker-stop-start)
     * [docker build](Basiscommando's-Docker#4-docker-build)
-    * [docker pull / docker push](Basiscommando's-Docker#5-docker-pull-push)
+    * [docker pull / docker push](Basiscommando's-Docker#5-docker-pull-docker-push)
     * [docker exec](Basiscommando's-Docker#6-docker-exec)
 
 * **Dockerfile & Docker Compose**
@@ -29,5 +29,5 @@
   * [Docker Compose](Dockerfile-&-Docker-Compose#docker-compose)
 
 * **Wat is CMS?**
-  * [Content Management Systems] (Wat-is-CMS%3F#content-management-systems)
+  * [Content Management Systems](Wat-is-CMS%3F#content-management-systems)
 
