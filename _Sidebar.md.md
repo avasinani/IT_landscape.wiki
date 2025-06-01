@@ -5,14 +5,14 @@
   * [Docker's rol in de containertechnologie](Docker-rol)
   * [Het aantal Docker-gebruikers groeit](Docker-gebruikers)
 
-* **Stapsgewijs instructies**
+* **Installatie-instructies voor Docker Desktop**
   * [Installatie-instructies voor Docker Desktop](Installatie-Docker-Desktop)
     * [1. Download Docker Desktop](Download-Docker-Desktop)
     * [2. Installatie uitvoeren](Installatie-uitvoeren)
     * [3. Eerste keer opstarten](Eerste-keer-opstarten)
     * [4. Controleren via terminal](Controleren-via-terminal)
 
-* **Basiscommando's**
+* **Basiscommando's Docker**
   * [Essentiële Docker-commando's](Basiscommando-s-Docker)
     * [docker run](docker-run)
     * [docker ps](docker-ps)
