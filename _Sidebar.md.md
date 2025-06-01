@@ -3,7 +3,7 @@
 * **Wat is Docker?**
   * [Wat is Docker nu precies?](Wat-is-Docker%3F#wat-is-docker-nu-precies)
   * [Docker's rol in de containertechnologie](Wat-is-Docker%3F#dockers-rol-in-de-containertechnologie)
-    * [Standaardisatie van containers sinds 2014] (Wat-is-Docker%3F#standaardisatie-van-containers-sinds-2014)
+    * [Standaardisatie van containers sinds 2014](Wat-is-Docker%3F#standaardisatie-van-containers-sinds-2014)
     * [Het aantal Docker-gebruikers groeit!](Wat-is-Docker%3F#het-aantal-docker-gebruikers-groeit)
     * [Gebruik door grote bedrijven](Wat-is-Docker%3F#gebruik-door-grote-bedrijven)
 
