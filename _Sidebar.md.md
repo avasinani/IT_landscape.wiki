@@ -3,5 +3,5 @@
   * [Wat is Docker nu precies?](Wat-is-Docker%3F#wat-is-docker-nu-precies)
   * [Docker’s rol in de containertechnologie](Wat-is-Docker%3F#dockers-rol-in-de-containertechnologie)
   * [Historische context](Wat-is-Docker%3F#historische-context)
-* [Installatie-instructies voor Docker](Installatie-instructies-voor-Docker)
+* [Installatie-instructies voor Docker](Installatie%E2%80%90instructies-voor-Docker-Desktop)
 * [Basiscommando’s Docker](Basiscommando-s-Docker)
