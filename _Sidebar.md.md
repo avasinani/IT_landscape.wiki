@@ -3,7 +3,7 @@
 * **Wat is Docker?**
   * [Wat is Docker nu precies?](Wat-is-Docker%3F#wat-is-docker-nu-precies)
   * [Docker's rol in de containertechnologie](Wat-is-Docker%3F#dockers-rol-in-de-containertechnologie)
-   * [Het aantal Docker-gebruikers groeit](Docker-gebruikers)
+    * [Het aantal Docker-gebruikers groeit](Docker-gebruikers)
 
 * **Installatie-instructies voor Docker Desktop**
   * [Installatie-instructies voor Docker Desktop](Installatie-Docker-Desktop)
