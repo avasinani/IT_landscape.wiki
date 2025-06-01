@@ -4,7 +4,7 @@ Docker is een open-source platform voor het ontwikkelen van applicaties, zijn li
 <p align="center">
   <img src="https://perfectmediaserver.com/images/logos/docker-logo-horizontal.png"
        alt="Docker logo"
-       width="250" />
+       width="250"/>
 </p>
 
 # Docker's Rol in de Containertechnologie
